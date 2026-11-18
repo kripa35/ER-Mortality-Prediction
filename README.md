@@ -79,7 +79,7 @@ The Random Forest-based five-feature model provides a robust, interpretable tool
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/<your-username>/ER-Mortality-Prediction.git
+git clone https://github.com/<kripa35>/ER-Mortality-Prediction.git
 ```
 2. Navigate into the project folder:
 ```bash
@@ -110,7 +110,7 @@ streamlit run streamlit_app/app.py
 
 **⚠️ Disclaimer: This app is for research and demonstration purposes only for now.**
 
-> **Data is available upon request.**
+> **The de-identified dataset is available in Zenodo: https://doi.org/10.5281/zenodo.24213356 (CC BY 4.0).**
 
 
 
